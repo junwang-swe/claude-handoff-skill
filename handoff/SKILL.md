@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: 產出交接摘要（Handoff Summary）或接續上一棒進度。供使用者關閉目前視窗、在新對話視窗延續開發。Produces or resumes a handoff summary so you can switch sessions cleanly without memory loss. 觸發詞：交接、交接摘要、handoff、換視窗、開新視窗、開新對話、上下文快要滿了、幫我總結目前進度 / Trigger words: handoff, resume, resume handoff, context handoff, session summary, continue in a new session, context window almost full. 支援產出四段式交接檔並自動登錄 Obsidian 待辦清單，接續則僅由 `/handoff resume` 明確觸發。
+description: "產出交接摘要（Handoff Summary）或接續上一棒進度。供使用者關閉目前視窗、在新對話視窗延續開發。Produces or resumes a handoff summary so you can switch sessions cleanly without memory loss. 觸發詞：交接、交接摘要、handoff、換視窗、開新視窗、開新對話、上下文快要滿了、幫我總結目前進度 / Trigger words: handoff, resume, resume handoff, context handoff, session summary, continue in a new session, context window almost full. 支援產出四段式交接檔並自動登錄 Obsidian 待辦清單，接續則僅由 `/handoff resume` 明確觸發。"
 license: MIT
 allowed-tools: Bash(git status:*), Bash(git diff:*), Bash(git log:*), Bash(git stash list:*), Bash(python3 *handoff-manager.py*)
 argument-hint: "[resume <issue|branch> | list | complete | output-file-path]"
